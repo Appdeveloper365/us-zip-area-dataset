@@ -1,0 +1,41 @@
+{
+  "name": "opencode-launcher",
+  "displayName": "OpenCode Launcher",
+  "description": "Launch the local OpenCode web UI from VS Code.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.94.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "opencodeLauncher",
+          "title": "OpenCode",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "opencodeLauncher": [
+        {
+          "id": "opencodeLauncherView",
+          "name": "OpenCode",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "opencodeLauncher.openWebUI",
+        "title": "OpenCode: Launch Web UI"
+      }
+    ]
+  }
+}

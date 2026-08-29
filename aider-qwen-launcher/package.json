@@ -1,0 +1,41 @@
+{
+  "name": "aider-qwen-launcher",
+  "displayName": "Aider Qwen Flutter",
+  "description": "Launch Aider with Qwen 2.5 Coder for the current Flutter workspace.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.94.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "aiderQwenLauncher",
+          "title": "Aider Qwen",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "aiderQwenLauncher": [
+        {
+          "id": "aiderQwenLauncherView",
+          "name": "Aider Qwen Flutter",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "aiderQwenLauncher.launch",
+        "title": "Aider Qwen: Launch Flutter Agent"
+      }
+    ]
+  }
+}
