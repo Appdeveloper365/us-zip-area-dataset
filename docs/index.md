@@ -109,7 +109,7 @@ This application does not host, store, relay, rebroadcast, or redistribute any a
 
 - [Privacy Policy](privacy)
 - [Terms of Use](terms)
-- Microsoft Store privacy URL placeholder: `https://<your-github-pages-domain>/privacy`
-- Microsoft Store terms URL placeholder: `https://<your-github-pages-domain>/terms`
+- Microsoft Store privacy URL: `https://appdeveloper365.github.io/us-zip-area-dataset/privacy`
+- Microsoft Store terms URL: `https://appdeveloper365.github.io/us-zip-area-dataset/terms`
 
 Last updated: August 30, 2026

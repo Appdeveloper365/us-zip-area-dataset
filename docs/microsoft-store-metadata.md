@@ -14,9 +14,9 @@ This file is submission-ready source copy. Review character counters and the fin
 | Support email | gmailbox365@gmail.com |
 | Support phone | Not supplied; leave the Partner Center field blank unless an actual business number is later provided |
 | Business address | Not supplied; use only publisher information required privately by Partner Center unless an actual public business address is later provided |
-| Support URL | `https://<your-github-pages-domain>/` |
-| Privacy policy URL | `https://<your-github-pages-domain>/privacy` |
-| Terms URL | `https://<your-github-pages-domain>/terms` |
+| Support URL | `https://appdeveloper365.github.io/us-zip-area-dataset/` |
+| Privacy policy URL | `https://appdeveloper365.github.io/us-zip-area-dataset/privacy` |
+| Terms URL | `https://appdeveloper365.github.io/us-zip-area-dataset/terms` |
 
 ## Short description
 
