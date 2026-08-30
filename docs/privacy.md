@@ -10,7 +10,7 @@ layout: default
 **Developer:** Appdeveloper365
 **Contact:** [gmailbox365@gmail.com](mailto:gmailbox365@gmail.com)
 
-This Privacy Policy explains what information OmniToolkit ("the app") does and does not collect across its tools — weather lookup, calendar with notes, the internet radio directory, and ZIP / area code / city lookup — and how the app handles radio streaming. We designed the app to work without collecting personal data.
+This Privacy Policy explains what information OmniToolkit ("the app") does and does not collect across its tools — weather lookup, calendar with notes, calculator, the internet radio directory, and ZIP / area code / city lookup — and how the app handles radio streaming. We designed the app to work without collecting personal data.
 
 ---
 
@@ -85,11 +85,35 @@ Because the developer collects no personal data, there is no developer-held pers
 
 This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. The app functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
 
-## 11. Changes to This Policy
+## 11. Data Source Disclaimer
+
+OmniToolkit uses a combination of local processing and publicly available third‑party data sources. Each module retrieves or processes information differently, and the application does not host or control external data. The following statements describe how each module obtains its data and what limitations apply:
+
+### WEATHER MODULE
+
+Weather data is retrieved from publicly available third‑party weather APIs. OmniToolkit does not host, store, or generate weather information. All weather conditions and forecasts originate from external providers, and availability or accuracy depends on those services. Outages or changes in weather data are caused by the data provider, not the OmniToolkit application.
+
+### CALENDAR MODULE
+
+Holiday and calendar observance data comes from publicly available datasets. OmniToolkit does not define or modify holiday rules, dates, or classifications. All holiday information originates from external authorities, and changes in observances or definitions are determined by those authorities, not the OmniToolkit application.
+
+### RADIO MODULE
+
+This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. OmniToolkit functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
+
+### CALCULATOR MODULE
+
+The Calculator module performs all calculations locally on the user’s device. It does not connect to external servers, APIs, or third‑party data providers. All results are computed directly within the application, and no external data is transmitted or retrieved during calculator operations.
+
+### ZIP + AREA CODE LOOKUP MODULE
+
+ZIP and area code lookup data is sourced from curated public datasets derived from postal and telecommunications records. OmniToolkit does not generate ZIP codes, area codes, city mappings, or regional assignments. All lookup results originate from third‑party datasets, and changes in postal or telecom assignments are determined by the respective authorities, not the OmniToolkit application. Missing or outdated entries reflect changes in external datasets rather than an error in the app.
+
+## 12. Changes to This Policy
 
 If the app's data practices ever change, this policy will be updated and the effective date revised before the change takes effect. Material changes will be noted in the app's release notes.
 
-## 12. Contact
+## 13. Contact
 
 For any privacy question or concern, contact:
 **Email:** [gmailbox365@gmail.com](mailto:gmailbox365@gmail.com)

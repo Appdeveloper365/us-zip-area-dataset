@@ -20,7 +20,7 @@ The developer grants you a personal, non-exclusive, non-transferable, revocable 
 
 ## 2. What the App Is
 
-The app is a suite of daily-use tools for Windows: a weather lookup with dual time display, a calendar with locally stored notes, a **directory and playback tool** for publicly available internet radio streams, and a US ZIP / area code / city lookup powered by built-in data that is refreshed online. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6, which forms an integral part of these Terms.
+The app is a suite of daily-use tools for Windows: a weather lookup with dual time display, a calendar with locally stored notes and holiday observances, a local calculator, a **directory and playback tool** for publicly available internet radio streams, and a US ZIP / area code / city lookup powered by built-in data that is refreshed online. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6 and the Data Source Disclaimer in Section 7, which form an integral part of these Terms.
 
 ## 3. User Responsibilities
 
@@ -53,11 +53,35 @@ Stations may go offline, change URLs, or alter programming at any time without n
 
 This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. The app functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
 
-## 7. Disclaimer of Warranties
+## 7. Data Source Disclaimer
+
+OmniToolkit uses a combination of local processing and publicly available third‑party data sources. Each module retrieves or processes information differently, and the application does not host or control external data. The following statements describe how each module obtains its data and what limitations apply:
+
+### WEATHER MODULE
+
+Weather data is retrieved from publicly available third‑party weather APIs. OmniToolkit does not host, store, or generate weather information. All weather conditions and forecasts originate from external providers, and availability or accuracy depends on those services. Outages or changes in weather data are caused by the data provider, not the OmniToolkit application.
+
+### CALENDAR MODULE
+
+Holiday and calendar observance data comes from publicly available datasets. OmniToolkit does not define or modify holiday rules, dates, or classifications. All holiday information originates from external authorities, and changes in observances or definitions are determined by those authorities, not the OmniToolkit application.
+
+### RADIO MODULE
+
+This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. OmniToolkit functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
+
+### CALCULATOR MODULE
+
+The Calculator module performs all calculations locally on the user’s device. It does not connect to external servers, APIs, or third‑party data providers. All results are computed directly within the application, and no external data is transmitted or retrieved during calculator operations.
+
+### ZIP + AREA CODE LOOKUP MODULE
+
+ZIP and area code lookup data is sourced from curated public datasets derived from postal and telecommunications records. OmniToolkit does not generate ZIP codes, area codes, city mappings, or regional assignments. All lookup results originate from third‑party datasets, and changes in postal or telecom assignments are determined by the respective authorities, not the OmniToolkit application. Missing or outdated entries reflect changes in external datasets rather than an error in the app.
+
+## 8. Disclaimer of Warranties
 
 THE APP IS PROVIDED **"AS IS" AND "AS AVAILABLE"**, WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR UNINTERRUPTED, ERROR-FREE OPERATION. THE DEVELOPER DOES NOT WARRANT THE AVAILABILITY, QUALITY, OR LEGALITY OF ANY THIRD-PARTY STREAM, NOR THE ACCURACY, TIMELINESS, OR COMPLETENESS OF ANY WEATHER, TIME ZONE, ZIP CODE, AREA CODE, OR CITY DATA.
 
-## 8. Limitation of Liability
+## 9. Limitation of Liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
 
@@ -65,23 +89,23 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
 - THE DEVELOPER'S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE APP SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM;
 - NOTHING IN THESE TERMS EXCLUDES LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW. SOME JURISDICTIONS DO NOT ALLOW CERTAIN EXCLUSIONS, SO SOME OF THE ABOVE MAY NOT APPLY TO YOU. STATUTORY CONSUMER RIGHTS REMAIN UNAFFECTED.
 
-## 9. Indemnity
+## 10. Indemnity
 
 You agree to indemnify and hold the developer harmless from claims arising out of your violation of these Terms, including any unlawful recording, redistribution, or commercial use of third-party streams.
 
-## 10. Termination
+## 11. Termination
 
-These Terms remain in effect until terminated. The developer may terminate your license if you breach these Terms. Uninstalling the app also ends the license. Sections 4 and 6–9 survive termination.
+These Terms remain in effect until terminated. The developer may terminate your license if you breach these Terms. Uninstalling the app also ends the license. Sections 4 and 6–10 survive termination.
 
-## 11. Changes to These Terms
+## 12. Changes to These Terms
 
 These Terms may be updated from time to time; the effective date above will be revised. Continued use of the app after an update constitutes acceptance of the revised Terms.
 
-## 12. Governing Law
+## 13. Governing Law
 
 These Terms are governed by the laws applicable in the developer's place of business, without regard to conflict-of-law rules, except where the mandatory consumer-protection law of your country of residence applies.
 
-## 13. Contact
+## 14. Contact
 
 Questions about these Terms: [gmailbox365@gmail.com](mailto:gmailbox365@gmail.com)
 

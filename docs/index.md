@@ -16,7 +16,7 @@ layout: default
 **Business address:** Street, City, State ZIP, Country
 -->
 
-Welcome to the official support page for OmniToolkit — your daily-use toolkit for Windows, combining weather lookup with dual time display, a calendar with built-in notes, a directory of publicly available internet radio stations, and instant US ZIP / area code / city lookup. If you are experiencing a problem with the app, please read the troubleshooting steps and FAQ below before contacting us — most common issues can be resolved in under a minute.
+Welcome to the official support page for OmniToolkit — your daily-use toolkit for Windows, combining weather lookup with dual time display, a calendar with built-in notes and holiday data, a local calculator, a directory of publicly available internet radio stations, and instant US ZIP / area code / city lookup. If you are experiencing a problem with the app, please read the troubleshooting steps and FAQ below before contacting us — most common issues can be resolved in under a minute.
 
 ---
 
@@ -68,7 +68,7 @@ Radio streams are operated entirely by the station owners. The app only points y
 ## FAQ
 
 **What tools are included?**
-Four daily-use tools: weather lookup with dual time display (your local time and the destination's shown side by side), a calendar with notes attached to any date, a directory of publicly available internet radio stations, and a US ZIP / area code / city cross-lookup.
+Five daily-use tools: weather lookup with dual time display (your local time and the destination's shown side by side), a calendar with notes and holiday observances, a calculator that works entirely on your device, a directory of publicly available internet radio stations, and a US ZIP / area code / city cross-lookup.
 
 **Is OmniToolkit free?**
 The app is sold/commercialized as listed on its Microsoft Store page. The radio content itself is not sold by us — it remains the property of the respective station owners.
@@ -95,7 +95,7 @@ Stations are removed when they go permanently offline or when a stream owner req
 Yes — email us the station name and its publicly available stream URL and we will review it.
 
 **Does the app work offline?**
-The calendar, notes, and ZIP / area code / city lookup work offline — lookups use data built into the app. Radio playback and weather lookups require an internet connection, because streams come directly from the station owners' servers and weather data comes from its provider. When online, the app also refreshes its built-in dataset and station directory automatically.
+The calendar, notes, calculator, and ZIP / area code / city lookup work offline — the calculator computes everything on your device, and lookups use data built into the app. Radio playback and weather lookups require an internet connection, because streams come directly from the station owners' servers and weather data comes from its provider. When online, the app also refreshes its built-in dataset and station directory automatically.
 
 **How do I report a bug?**
 Use the contact instructions below and include the details from the support email template.
@@ -105,6 +105,32 @@ Use the contact instructions below and include the details from the support emai
 ## Radio Streaming Disclaimer
 
 This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. The app functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
+
+---
+
+## Data Source Disclaimer
+
+OmniToolkit uses a combination of local processing and publicly available third‑party data sources. Each module retrieves or processes information differently, and the application does not host or control external data. The following statements describe how each module obtains its data and what limitations apply:
+
+### WEATHER MODULE
+
+Weather data is retrieved from publicly available third‑party weather APIs. OmniToolkit does not host, store, or generate weather information. All weather conditions and forecasts originate from external providers, and availability or accuracy depends on those services. Outages or changes in weather data are caused by the data provider, not the OmniToolkit application.
+
+### CALENDAR MODULE
+
+Holiday and calendar observance data comes from publicly available datasets. OmniToolkit does not define or modify holiday rules, dates, or classifications. All holiday information originates from external authorities, and changes in observances or definitions are determined by those authorities, not the OmniToolkit application.
+
+### RADIO MODULE
+
+This application does not host, store, relay, rebroadcast, or redistribute any audio content. All radio streams are provided directly by their respective owners, and the app only passes the publicly available stream URL to the user’s media player. OmniToolkit functions solely as a directory and playback tool. The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream. If a station becomes unavailable, changes its stream URL, or requests removal, the app will comply, but the developer is not responsible for outages or content decisions made by the stream owners. Only the application itself is commercialized; the radio content remains the property of its respective owners.
+
+### CALCULATOR MODULE
+
+The Calculator module performs all calculations locally on the user’s device. It does not connect to external servers, APIs, or third‑party data providers. All results are computed directly within the application, and no external data is transmitted or retrieved during calculator operations.
+
+### ZIP + AREA CODE LOOKUP MODULE
+
+ZIP and area code lookup data is sourced from curated public datasets derived from postal and telecommunications records. OmniToolkit does not generate ZIP codes, area codes, city mappings, or regional assignments. All lookup results originate from third‑party datasets, and changes in postal or telecom assignments are determined by the respective authorities, not the OmniToolkit application. Missing or outdated entries reflect changes in external datasets rather than an error in the app.
 
 ---
 
