@@ -16,7 +16,7 @@ layout: default
 **Business address:** Street, City, State ZIP, Country
 -->
 
-Welcome to the official support page for OmniToolkit. If you are experiencing a problem with the app, please read the troubleshooting steps and FAQ below before contacting us — most common issues can be resolved in under a minute.
+Welcome to the official support page for OmniToolkit — your daily-use toolkit for Windows, combining weather lookup with dual time display, a calendar with built-in notes, a directory of publicly available internet radio stations, and instant US ZIP / area code / city lookup. If you are experiencing a problem with the app, please read the troubleshooting steps and FAQ below before contacting us — most common issues can be resolved in under a minute.
 
 ---
 
@@ -27,6 +27,22 @@ Welcome to the official support page for OmniToolkit. If you are experiencing a 
 2. Right-click the app in the Start menu and choose **App settings → Reset**. This clears the local cache without deleting the app.
 3. Reinstall the app from the Microsoft Store.
 4. If the problem persists, contact support using the template at the bottom of this page.
+
+### Weather isn't loading or shows the wrong place
+1. Weather lookups require an internet connection — check that you're online.
+2. Be specific with the place name: add a state or country (e.g., "Springfield, IL" instead of "Springfield"), or search by ZIP code.
+3. Weather data comes from third-party providers; brief outages on their side occasionally happen. Try again in a few minutes.
+4. The dual time display shows your Windows clock and the looked-up location's local time — if your own time looks wrong, check **Settings → Time & language → Date & time**.
+
+### A calendar note is missing or won't save
+1. Notes are stored locally on your device — they don't sync between PCs, so a note made on another device won't appear here.
+2. Make sure the date you're viewing is the date the note was saved on.
+3. **Warning:** resetting the app (**App settings → Reset**) permanently deletes local notes. Only reset as a last resort, and report the issue to support first.
+
+### ZIP / area code / city lookup returns no result
+1. This tool covers **US** ZIP codes, area codes, and cities. Non-US inputs won't match.
+2. Check for typos; enter exactly one value (a 5-digit ZIP, a 3-digit area code, or a city name).
+3. Lookups run against a built-in offline dataset, so no internet connection is needed. If a real code or city is missing or mapped incorrectly, please report it so we can fix the dataset in an update.
 
 ### A radio station won't play or keeps buffering
 1. Check your internet connection — streaming requires an active connection.
@@ -51,11 +67,20 @@ Radio streams are operated entirely by the station owners. The app only points y
 
 ## FAQ
 
+**What tools are included?**
+Four daily-use tools: weather lookup with dual time display (your local time and the destination's shown side by side), a calendar with notes attached to any date, a directory of publicly available internet radio stations, and a US ZIP / area code / city cross-lookup.
+
 **Is OmniToolkit free?**
 The app is sold/commercialized as listed on its Microsoft Store page. The radio content itself is not sold by us — it remains the property of the respective station owners.
 
 **Do you host the radio stations?**
 No. The app is a directory and playback tool only. See the full disclaimer below.
+
+**Does the weather tool track my location?**
+No. The app never reads your device's GPS or location. You type a city or ZIP code, and only that place name is sent to the weather data provider to fetch conditions.
+
+**Where are my calendar notes stored?**
+Only on your own device. Notes are never uploaded anywhere and are not visible to the developer. Uninstalling or resetting the app deletes them, so export or copy anything important first.
 
 **Do I need an account?**
 No. The app does not require registration or sign-in.
@@ -70,7 +95,7 @@ Stations are removed when they go permanently offline or when a stream owner req
 Yes — email us the station name and its publicly available stream URL and we will review it.
 
 **Does the app work offline?**
-The app opens offline, but radio playback requires an internet connection because streams come directly from the station owners' servers.
+The calendar, notes, and ZIP / area code / city lookup work fully offline. Radio playback and weather lookups require an internet connection, because streams come directly from the station owners' servers and weather data comes from its provider.
 
 **How do I report a bug?**
 Use the contact instructions below and include the details from the support email template.

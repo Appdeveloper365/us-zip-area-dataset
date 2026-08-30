@@ -20,7 +20,7 @@ The developer grants you a personal, non-exclusive, non-transferable, revocable 
 
 ## 2. What the App Is
 
-The app is a **directory and playback tool** for publicly available internet radio streams. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6, which forms an integral part of these Terms.
+The app is a suite of daily-use tools for Windows: a weather lookup with dual time display, a calendar with locally stored notes, a **directory and playback tool** for publicly available internet radio streams, and an offline US ZIP / area code / city lookup. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6, which forms an integral part of these Terms.
 
 ## 3. User Responsibilities
 
@@ -35,9 +35,13 @@ You agree that you will:
 
 You are solely responsible for your use of the streams and for ensuring that listening to a given stream is lawful in your jurisdiction.
 
-## 4. Third-Party Content
+## 4. Third-Party Content and Data
 
 All stations, streams, names, logos, and audio content belong to their respective owners. The developer does not endorse and is not responsible for any content transmitted by any station, including its accuracy, legality, decency, or advertising. Any dispute regarding stream content must be directed to the respective station owner.
+
+Weather information is obtained from third-party data providers and is offered for general informational and planning purposes only. It may be delayed, incomplete, or inaccurate, and **must not be relied upon for safety-critical decisions** (e.g., severe-weather, travel-safety, aviation, or marine decisions) — always consult official meteorological services for those. ZIP, area code, and city data is provided on a best-effort basis and may contain errors or become outdated as codes change.
+
+Calendar notes are stored only on your device; you are responsible for backing up any notes you cannot afford to lose, since resetting or uninstalling the app deletes them.
 
 Stream owners may request correction or removal of their listing at any time by emailing [gmailbox365@gmail.com](mailto:gmailbox365@gmail.com); such requests will be honored.
 
@@ -51,13 +55,13 @@ This application does not host, store, relay, rebroadcast, or redistribute any a
 
 ## 7. Disclaimer of Warranties
 
-THE APP IS PROVIDED **"AS IS" AND "AS AVAILABLE"**, WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR UNINTERRUPTED, ERROR-FREE OPERATION. THE DEVELOPER DOES NOT WARRANT THE AVAILABILITY, QUALITY, OR LEGALITY OF ANY THIRD-PARTY STREAM.
+THE APP IS PROVIDED **"AS IS" AND "AS AVAILABLE"**, WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR UNINTERRUPTED, ERROR-FREE OPERATION. THE DEVELOPER DOES NOT WARRANT THE AVAILABILITY, QUALITY, OR LEGALITY OF ANY THIRD-PARTY STREAM, NOR THE ACCURACY, TIMELINESS, OR COMPLETENESS OF ANY WEATHER, TIME ZONE, ZIP CODE, AREA CODE, OR CITY DATA.
 
 ## 8. Limitation of Liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
 
-- THE DEVELOPER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM OR RELATED TO YOUR USE OF (OR INABILITY TO USE) THE APP OR ANY THIRD-PARTY STREAM;
+- THE DEVELOPER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM OR RELATED TO YOUR USE OF (OR INABILITY TO USE) THE APP, ANY THIRD-PARTY STREAM, OR ANY THIRD-PARTY DATA (INCLUDING WEATHER INFORMATION);
 - THE DEVELOPER'S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE APP SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM;
 - NOTHING IN THESE TERMS EXCLUDES LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW. SOME JURISDICTIONS DO NOT ALLOW CERTAIN EXCLUSIONS, SO SOME OF THE ABOVE MAY NOT APPLY TO YOU. STATUTORY CONSUMER RIGHTS REMAIN UNAFFECTED.
 

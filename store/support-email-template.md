@@ -17,6 +17,8 @@ Hello OmniToolkit Support,
 
 **Device type:** [e.g., desktop PC / laptop / tablet]
 
+**Tool affected:** [Weather / Calendar & notes / Radio / ZIP-area-city lookup / App in general]
+
 **What happened:**
 [Describe the problem in one or two sentences.]
 

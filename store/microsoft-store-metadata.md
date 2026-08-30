@@ -11,7 +11,7 @@ Everything below maps directly to fields in **Microsoft Partner Center → Store
 | App name | OmniToolkit |
 | Version | 1.0.0 |
 | Publisher display name | Appdeveloper365 |
-| Category | Music (subcategory: Radio) |
+| Category | Utilities & tools |
 | Support contact / email | gmailbox365@gmail.com |
 | Website / support page URL | `https://appdeveloper365.github.io/OmniToolkit/` |
 | Privacy policy URL (required) | `https://appdeveloper365.github.io/OmniToolkit/privacy` |
@@ -26,29 +26,35 @@ Business address: Street, City, State ZIP, Country
 
 ## Short Description (≤ 200 characters)
 
-> Discover and play internet radio stations from around the world. A fast, clean directory and playback tool for Windows — no account, no ads from us, no data collection.
+> Your daily essentials in one app: weather with dual time display, a calendar with built-in notes, a worldwide internet radio directory, and instant US ZIP, area code, and city lookup.
 
-*(191 characters)*
+*(185 characters)*
 
 ## Long Description (Partner Center "Description", ≤ 10,000 characters)
 
-> **OmniToolkit** is a fast, lightweight internet radio directory and player for Windows. Browse thousands of publicly available stations by genre, country, and language, hit play, and enjoy — no account, no sign-up, and no personal data collection.
+> **OmniToolkit** is a powerhouse of daily-use tools in one fast, lightweight Windows app. Check the weather with local and destination time side by side, plan your days with a calendar that keeps notes right where you need them, tune in to internet radio from around the world, and look up any US ZIP code, area code, or city in an instant — all with no account, no sign-up, and no personal data collection.
 >
-> Built as a native Windows desktop app, OmniToolkit starts instantly, stays out of your way, and remembers your favorites locally on your own device. Whether you want news from home, jazz from Paris, or talk radio from across the globe, your next station is two clicks away.
+> **YOUR DAILY TOOLS**
+>
+> • **Weather with dual time display** — current conditions for any city you enter, with your local time and the destination's time shown side by side. Perfect for planning calls and trips across time zones.
+> • **Calendar with built-in notes** — attach notes to any date and see them at a glance. Everything is stored locally on your own device.
+> • **Internet radio directory** — browse thousands of publicly available stations by genre, country, and language, with one-click playback and local favorites.
+> • **ZIP / area code / city lookup** — enter any one of a US ZIP code, area code, or city and instantly find the others, powered by a built-in offline dataset.
 >
 > **HIGHLIGHTS**
 >
-> • Browse a large directory of publicly available internet radio stations
-> • Search and filter by genre, country, and language
-> • One-click playback with instant station switching
-> • Favorites and recently played lists — stored only on your device
-> • Sleek, keyboard-friendly interface with light and dark themes
+> • Four everyday tools in one clean, keyboard-friendly interface
+> • Dual time display for any weather location
+> • Calendar notes stored only on your device
+> • Large directory of publicly available internet radio stations
+> • Instant offline US ZIP, area code, and city cross-lookup
+> • Light and dark themes
 > • No account required, no developer ads, no tracking, no data collection
 > • Lightweight and battery-friendly
 >
 > **YOUR PRIVACY**
 >
-> OmniToolkit collects no personal data. Favorites and settings never leave your device. See our privacy policy for full details.
+> OmniToolkit collects no personal data. Calendar notes, favorites, and settings never leave your device. Weather lookups send only the place name you type to the weather data provider. See our privacy policy for full details.
 >
 > **IMPORTANT — RADIO STREAMING DISCLAIMER**
 >
@@ -56,45 +62,46 @@ Business address: Street, City, State ZIP, Country
 >
 > Station owners may request listing corrections or removal at any time via gmailbox365@gmail.com.
 >
-> Playback requires an internet connection. Individual streams may include advertising inserted by the station owners.
+> Radio playback and weather lookups require an internet connection; the calendar, notes, and ZIP/area code/city lookup work fully offline. Individual radio streams may include advertising inserted by the station owners. Weather information comes from third-party data providers and is provided for general planning purposes only.
 
 ## Features List (Partner Center "App features", up to 20 entries, ≤ 200 chars each)
 
-1. Directory of thousands of publicly available internet radio stations
-2. Search and filter by genre, country, and language
-3. One-click playback with instant station switching
-4. Local favorites and recently played lists
-5. Light and dark themes
-6. Full keyboard navigation and screen reader support
-7. No account, no tracking, no data collection
-8. Lightweight native Windows app
+1. Weather lookup for any city with dual time display (your local time and the destination's)
+2. Calendar with built-in notes attached to any date, stored only on your device
+3. Directory of thousands of publicly available internet radio stations with one-click playback
+4. Instant US ZIP code, area code, and city cross-lookup — works fully offline
+5. Search and filter radio stations by genre, country, and language
+6. Local favorites and recently played lists
+7. Light and dark themes with full keyboard navigation and screen reader support
+8. No account, no tracking, no data collection
 
 ## Keywords (Partner Center "Search terms", max 7 terms)
 
-1. internet radio
-2. radio player
-3. online radio
-4. live radio
-5. radio stations
-6. world radio
-7. music streaming
+1. toolkit
+2. weather
+3. calendar with notes
+4. internet radio
+5. zip code lookup
+6. area code lookup
+7. world clock
 
 ## Screenshot Captions (≤ 200 characters each)
 
-1. "Browse thousands of stations by genre, country, and language."
-2. "One-click playback — switch stations instantly."
-3. "Keep your favorite stations one click away, stored only on your device."
-4. "Powerful search finds the right station in seconds."
-5. "Light and dark themes that follow your Windows preference."
-6. "Now playing view with clean, distraction-free controls."
+1. "Four everyday tools in one app — weather, calendar, radio, and ZIP/area code lookup."
+2. "Check conditions anywhere, with your local time and the destination's time side by side."
+3. "Plan your month with notes attached right to the calendar — stored only on your device."
+4. "Browse thousands of publicly available radio stations by genre, country, and language."
+5. "Type a ZIP code, area code, or city and instantly find the others — even offline."
+6. "Light and dark themes that follow your Windows preference."
 
 ## Release Notes (version 1.0.0)
 
 > **Version 1.0.0 — initial release**
-> • Station directory with search and filters by genre, country, and language
-> • One-click playback with favorites and recently played (stored locally)
-> • Light and dark themes
-> • Keyboard navigation and screen reader support
+> • Weather lookup with dual time display for any city
+> • Calendar with built-in notes (stored locally)
+> • Internet radio directory with search, filters, favorites, and one-click playback
+> • Offline US ZIP code, area code, and city cross-lookup
+> • Light and dark themes, keyboard navigation, and screen reader support
 > • No account required; no personal data collected
 
 ---
@@ -117,7 +124,7 @@ Answer the IARC questionnaire as follows. Expected outcome: **IARC 3+ / ESRB Eve
 | Does the app collect or share personal information? | **No** |
 | Does the app contain in-app purchases or offer digital goods? | **No** (adjust if you add IAP later) |
 | Does the app contain advertising? | **No developer advertising.** Note: third-party radio streams may carry audio ads inserted by station owners; the app itself displays none. |
-| Does the app provide unrestricted access to the internet (e.g., open browser)? | **No** — it accesses only curated, publicly available radio stream URLs. |
+| Does the app provide unrestricted access to the internet (e.g., open browser)? | **No** — it accesses only curated, publicly available radio stream URLs and a weather data service. |
 | Does the app stream or provide access to content not rated by IARC (e.g., live audio)? | **Yes** — live internet radio provided by third-party station owners. Declare this where the questionnaire asks about access to real-time or unrated third-party content. |
 
 **Note for the "unrated content" disclosure:** live radio content is produced and controlled entirely by third-party station owners; content varies by station and cannot be pre-rated.
@@ -128,7 +135,7 @@ Answer the IARC questionnaire as follows. Expected outcome: **IARC 3+ / ESRB Eve
 
 Only check Partner Center's accessibility box after verifying the app against these criteria; the notes below describe the intended, testable behavior of version 1.0.0:
 
-- **Keyboard:** all functionality (browse, search, play/stop, volume, favorites) is operable by keyboard alone; visible focus indicators throughout; no keyboard traps.
+- **Keyboard:** all functionality (weather lookup, calendar and notes, ZIP/area code search, radio browse, play/stop, volume, favorites) is operable by keyboard alone; visible focus indicators throughout; no keyboard traps.
 - **Screen readers:** UI controls expose names, roles, and states via UI Automation; tested with Windows Narrator; playback state changes are announced.
 - **Contrast and theming:** text meets WCAG 2.1 AA contrast (4.5:1); the app respects Windows high-contrast themes and light/dark preference.
 - **Scaling:** layout reflows correctly at 100–200% display scaling and with enlarged system text sizes.
@@ -141,9 +148,8 @@ Only check Partner Center's accessibility box after verifying the app against th
 
 | Field | Value |
 |-------|-------|
-| Category | Music |
-| Subcategory | Radio |
+| Category | Utilities & tools |
 | Privacy policy URL | `https://appdeveloper365.github.io/OmniToolkit/privacy` |
 | Website | `https://appdeveloper365.github.io/OmniToolkit/` |
 | Support contact info | gmailbox365@gmail.com (+ optional phone/address from the comment block above) |
-| System requirements — internet | Required for playback |
+| System requirements — internet | Required for radio playback and weather lookups; calendar, notes, and ZIP/area code lookup work offline |

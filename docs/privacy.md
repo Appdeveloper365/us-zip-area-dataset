@@ -10,7 +10,7 @@ layout: default
 **Developer:** Appdeveloper365
 **Contact:** [gmailbox365@gmail.com](mailto:gmailbox365@gmail.com)
 
-This Privacy Policy explains what information OmniToolkit ("the app") does and does not collect, and how the app handles radio streaming. We designed the app to work without collecting personal data.
+This Privacy Policy explains what information OmniToolkit ("the app") does and does not collect across its tools — weather lookup, calendar with notes, the internet radio directory, and ZIP / area code / city lookup — and how the app handles radio streaming. We designed the app to work without collecting personal data.
 
 ---
 
@@ -27,10 +27,11 @@ This Privacy Policy explains what information OmniToolkit ("the app") does and d
 
 - Names, email addresses, or other contact details
 - Account credentials (there are no accounts)
-- Precise or approximate location
+- Precise or approximate device location (the app never reads GPS or Windows location services; weather is looked up from a place name you type)
 - Contacts, files, photos, or documents
 - Microphone or camera input
 - Advertising identifiers
+- Calendar entries or notes sent to the developer (notes are stored **locally on your device only** and never leave it)
 - Listening history sent to the developer (any favorites or recently played lists are stored **locally on your device only** and never leave it)
 
 ## 3. Data Stored Locally on Your Device
@@ -38,14 +39,20 @@ This Privacy Policy explains what information OmniToolkit ("the app") does and d
 To function, the app may store the following on your own device only:
 
 - App settings and preferences (e.g., volume, theme)
+- Calendar notes you create
+- Saved weather locations and recently looked-up places
 - Favorites and recently played stations
 - A cached copy of the station directory for faster loading
 
-This data never leaves your device, is not accessible to the developer, and is deleted when you reset or uninstall the app (**Settings → Apps → OmniToolkit → Advanced options → Reset / Uninstall**).
+The US ZIP / area code / city lookup runs entirely against a dataset bundled with the app, so those searches never leave your device at all.
 
-## 4. Network Connections and Third-Party Streams
+This data never leaves your device, is not accessible to the developer, and is deleted when you reset or uninstall the app (**Settings → Apps → OmniToolkit → Advanced options → Reset / Uninstall**). Because notes are local-only, deleting the app also deletes your notes — export anything important first.
 
-When you play a station, the app passes the station's publicly available stream URL to the media player, and your device connects **directly to the station owner's server**. That connection is between you and the stream owner:
+## 4. Network Connections: Weather Data and Third-Party Streams
+
+**Weather lookups.** When you look up the weather, the app sends only the place name or ZIP code you typed to a third-party weather data provider and displays the result. No account identifier, device location, or other personal data accompanies the request; as with any internet request, the provider's servers can see your IP address under the provider's own privacy policy. The dual time display is computed on your device from the location's time zone and your Windows clock — no additional data is sent.
+
+**Radio streams.** When you play a station, the app passes the station's publicly available stream URL to the media player, and your device connects **directly to the station owner's server**. That connection is between you and the stream owner:
 
 - The developer does not host, proxy, relay, or log these connections.
 - The stream owner may see your IP address and standard connection metadata, exactly as any website you visit does. Their handling of that data is governed by **their** privacy policies, not this one.
