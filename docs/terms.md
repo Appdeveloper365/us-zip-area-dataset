@@ -20,7 +20,7 @@ The developer grants you a personal, non-exclusive, non-transferable, revocable 
 
 ## 2. What the App Is
 
-The app is a suite of daily-use tools for Windows: a weather lookup with dual time display, a calendar with locally stored notes, a **directory and playback tool** for publicly available internet radio streams, and an offline US ZIP / area code / city lookup. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6, which forms an integral part of these Terms.
+The app is a suite of daily-use tools for Windows: a weather lookup with dual time display, a calendar with locally stored notes, a **directory and playback tool** for publicly available internet radio streams, and a US ZIP / area code / city lookup powered by built-in data that is refreshed online. It does not create, host, or distribute audio content. See the Radio Streaming Disclaimer in Section 6, which forms an integral part of these Terms.
 
 ## 3. User Responsibilities
 

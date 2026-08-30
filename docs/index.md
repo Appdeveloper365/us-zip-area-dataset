@@ -42,7 +42,7 @@ Welcome to the official support page for OmniToolkit — your daily-use toolkit 
 ### ZIP / area code / city lookup returns no result
 1. This tool covers **US** ZIP codes, area codes, and cities. Non-US inputs won't match.
 2. Check for typos; enter exactly one value (a 5-digit ZIP, a 3-digit area code, or a city name).
-3. Lookups run against a built-in offline dataset, so no internet connection is needed. If a real code or city is missing or mapped incorrectly, please report it so we can fix the dataset in an update.
+3. Lookups run against a dataset built into the app, so searching needs no internet connection; when you are online, the app automatically downloads dataset updates. If a real code or city is missing or mapped incorrectly, please report it so we can fix it in the next dataset update.
 
 ### A radio station won't play or keeps buffering
 1. Check your internet connection — streaming requires an active connection.
@@ -95,7 +95,7 @@ Stations are removed when they go permanently offline or when a stream owner req
 Yes — email us the station name and its publicly available stream URL and we will review it.
 
 **Does the app work offline?**
-The calendar, notes, and ZIP / area code / city lookup work fully offline. Radio playback and weather lookups require an internet connection, because streams come directly from the station owners' servers and weather data comes from its provider.
+The calendar, notes, and ZIP / area code / city lookup work offline — lookups use data built into the app. Radio playback and weather lookups require an internet connection, because streams come directly from the station owners' servers and weather data comes from its provider. When online, the app also refreshes its built-in dataset and station directory automatically.
 
 **How do I report a bug?**
 Use the contact instructions below and include the details from the support email template.

@@ -44,7 +44,7 @@ To function, the app may store the following on your own device only:
 - Favorites and recently played stations
 - A cached copy of the station directory for faster loading
 
-The US ZIP / area code / city lookup runs entirely against a dataset bundled with the app, so those searches never leave your device at all.
+The US ZIP / area code / city lookup runs entirely against a dataset built into the app, so those searches never leave your device. When online, the app may periodically download an updated copy of its built-in datasets (the ZIP/area-code data and the station directory); these update checks carry no personal data and do not include your search history.
 
 This data never leaves your device, is not accessible to the developer, and is deleted when you reset or uninstall the app (**Settings → Apps → OmniToolkit → Advanced options → Reset / Uninstall**). Because notes are local-only, deleting the app also deletes your notes — export anything important first.
 
@@ -58,7 +58,7 @@ This data never leaves your device, is not accessible to the developer, and is d
 - The stream owner may see your IP address and standard connection metadata, exactly as any website you visit does. Their handling of that data is governed by **their** privacy policies, not this one.
 - The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream.
 
-The app may also connect to a static directory source to refresh the station list. No personal data is sent with these requests.
+The app may also connect to a static directory source to refresh the station list, and to download updated copies of the built-in ZIP / area code / city dataset. No personal data is sent with these requests.
 
 ## 5. Microsoft Store Platform Data
 

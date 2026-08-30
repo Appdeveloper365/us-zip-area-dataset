@@ -39,7 +39,7 @@ Business address: Street, City, State ZIP, Country
 > • **Weather with dual time display** — current conditions for any city you enter, with your local time and the destination's time shown side by side. Perfect for planning calls and trips across time zones.
 > • **Calendar with built-in notes** — attach notes to any date and see them at a glance. Everything is stored locally on your own device.
 > • **Internet radio directory** — browse thousands of publicly available stations by genre, country, and language, with one-click playback and local favorites.
-> • **ZIP / area code / city lookup** — enter any one of a US ZIP code, area code, or city and instantly find the others, powered by a built-in offline dataset.
+> • **ZIP / area code / city lookup** — enter any one of a US ZIP code, area code, or city and instantly find the others. Powered by a built-in dataset, so lookups work even offline; the data refreshes automatically when you're online.
 >
 > **HIGHLIGHTS**
 >
@@ -47,7 +47,7 @@ Business address: Street, City, State ZIP, Country
 > • Dual time display for any weather location
 > • Calendar notes stored only on your device
 > • Large directory of publicly available internet radio stations
-> • Instant offline US ZIP, area code, and city cross-lookup
+> • Instant US ZIP, area code, and city cross-lookup — built-in data, works even offline
 > • Light and dark themes
 > • No account required, no developer ads, no tracking, no data collection
 > • Lightweight and battery-friendly
@@ -62,14 +62,14 @@ Business address: Street, City, State ZIP, Country
 >
 > Station owners may request listing corrections or removal at any time via gmailbox365@gmail.com.
 >
-> Radio playback and weather lookups require an internet connection; the calendar, notes, and ZIP/area code/city lookup work fully offline. Individual radio streams may include advertising inserted by the station owners. Weather information comes from third-party data providers and is provided for general planning purposes only.
+> Radio playback and weather lookups require an internet connection; the calendar, notes, and ZIP/area code/city lookup work offline using built-in data, with the connection used only to download dataset updates. Individual radio streams may include advertising inserted by the station owners. Weather information comes from third-party data providers and is provided for general planning purposes only.
 
 ## Features List (Partner Center "App features", up to 20 entries, ≤ 200 chars each)
 
 1. Weather lookup for any city with dual time display (your local time and the destination's)
 2. Calendar with built-in notes attached to any date, stored only on your device
 3. Directory of thousands of publicly available internet radio stations with one-click playback
-4. Instant US ZIP code, area code, and city cross-lookup — works fully offline
+4. Instant US ZIP code, area code, and city cross-lookup — built-in data works offline and refreshes when online
 5. Search and filter radio stations by genre, country, and language
 6. Local favorites and recently played lists
 7. Light and dark themes with full keyboard navigation and screen reader support
@@ -100,7 +100,7 @@ Business address: Street, City, State ZIP, Country
 > • Weather lookup with dual time display for any city
 > • Calendar with built-in notes (stored locally)
 > • Internet radio directory with search, filters, favorites, and one-click playback
-> • Offline US ZIP code, area code, and city cross-lookup
+> • US ZIP code, area code, and city cross-lookup with built-in data (works offline, updates online)
 > • Light and dark themes, keyboard navigation, and screen reader support
 > • No account required; no personal data collected
 
@@ -152,4 +152,4 @@ Only check Partner Center's accessibility box after verifying the app against th
 | Privacy policy URL | `https://appdeveloper365.github.io/OmniToolkit/privacy` |
 | Website | `https://appdeveloper365.github.io/OmniToolkit/` |
 | Support contact info | gmailbox365@gmail.com (+ optional phone/address from the comment block above) |
-| System requirements — internet | Required for radio playback and weather lookups; calendar, notes, and ZIP/area code lookup work offline |
+| System requirements — internet | Required for radio playback and weather lookups; calendar, notes, and ZIP/area code lookup work offline (built-in data, updated when online) |
