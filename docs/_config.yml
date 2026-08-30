@@ -1,0 +1,8 @@
+title: OmniToolkit Support
+description: Support, privacy, and terms for OmniToolkit for Windows
+theme: minima
+header_pages:
+  - index.md
+  - privacy.md
+  - terms.md
+
