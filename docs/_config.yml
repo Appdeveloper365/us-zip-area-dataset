@@ -1,0 +1,9 @@
+title: OmniToolkit Support
+description: Official support site for OmniToolkit — a Windows desktop app on the Microsoft Store.
+theme: jekyll-theme-primer
+
+# Simple top navigation rendered by themes that support header_pages
+header_pages:
+  - index.md
+  - privacy.md
+  - terms.md
