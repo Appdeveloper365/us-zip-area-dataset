@@ -13,8 +13,8 @@ Everything below maps directly to fields in **Microsoft Partner Center → Store
 | Publisher display name | Appdeveloper365 |
 | Category | Music (subcategory: Radio) |
 | Support contact / email | gmailbox365@gmail.com |
-| Website / support page URL | `https://appdeveloper365.github.io/<repository-name>/` |
-| Privacy policy URL (required) | `https://appdeveloper365.github.io/<repository-name>/privacy` |
+| Website / support page URL | `https://appdeveloper365.github.io/OmniToolkit/` |
+| Privacy policy URL (required) | `https://appdeveloper365.github.io/OmniToolkit/privacy` |
 
 <!-- Optional contact details for the Partner Center "Support contact info" section only.
 Do not place these anywhere else. Uncomment and fill in if desired:
@@ -143,7 +143,7 @@ Only check Partner Center's accessibility box after verifying the app against th
 |-------|-------|
 | Category | Music |
 | Subcategory | Radio |
-| Privacy policy URL | `https://appdeveloper365.github.io/<repository-name>/privacy` |
-| Website | `https://appdeveloper365.github.io/<repository-name>/` |
+| Privacy policy URL | `https://appdeveloper365.github.io/OmniToolkit/privacy` |
+| Website | `https://appdeveloper365.github.io/OmniToolkit/` |
 | Support contact info | gmailbox365@gmail.com (+ optional phone/address from the comment block above) |
 | System requirements — internet | Required for playback |

@@ -14,13 +14,13 @@ GitHub Pages-ready support site for **OmniToolkit** (Windows desktop app, Micros
 
 1. Push this `docs/` folder to your repository's default branch.
 2. In the repository: **Settings → Pages → Source → Deploy from a branch**, select your branch and the `/docs` folder, then save.
-3. Your site will be published at `https://appdeveloper365.github.io/<repository-name>/`.
+3. Your site will be published at `https://appdeveloper365.github.io/OmniToolkit/`.
 
 Once live, use these URLs in Microsoft Partner Center:
 
-- **Support contact info / website:** `https://appdeveloper365.github.io/<repository-name>/`
-- **Privacy policy URL** (required): `https://appdeveloper365.github.io/<repository-name>/privacy`
-- **Terms URL:** `https://appdeveloper365.github.io/<repository-name>/terms`
+- **Support contact info / website:** `https://appdeveloper365.github.io/OmniToolkit/`
+- **Privacy policy URL** (required): `https://appdeveloper365.github.io/OmniToolkit/privacy`
+- **Terms URL:** `https://appdeveloper365.github.io/OmniToolkit/terms`
 
 ## Optional contact details
 
