@@ -22,28 +22,25 @@ class AssetImporter {
       await batch.commit(noResult: true);
       await prefs.setBool('holidaysImported', true);
     }
-    
+
     final lookupRows = await db.rawQuery('SELECT COUNT(*) as c FROM lookup');
     if ((lookupRows.first['c'] as int? ?? 0) < 1000) {
       await importLookupData(db);
       await prefs.setBool('lookupImported', true);
     }
 
-    if (await _needsImport(db, prefs, 'radioImported', 'radio_streams')) {
-      final data = await _loadList('assets/data/radio_streams.json');
-      final batch = db.batch();
-      for (final entry in data) {
-        final url = (entry['url'] ?? entry['url_resolved'] ?? '') as String;
-        if (!url.startsWith('https://')) continue;
-        batch.insert('radio_streams', {
-          'name': entry['name'],
-          'url': url,
-          'codec': entry['codec'] ?? 'MP3',
-        });
-      }
-      await batch.commit(noResult: true);
-      await prefs.setBool('radioImported', true);
+    final radioData = await _loadList('assets/data/radio_streams.json');
+    final radioBatch = db.batch()..delete('radio_streams');
+    for (final entry in radioData) {
+      final url = (entry['url'] ?? entry['url_resolved'] ?? '') as String;
+      if (!url.startsWith('https://')) continue;
+      radioBatch.insert('radio_streams', {
+        'name': entry['name'],
+        'url': url,
+        'codec': entry['codec'] ?? 'MP3',
+      });
     }
+    await radioBatch.commit(noResult: true);
   }
 
   static Future<void> importLookupData(Database db) async {
@@ -78,9 +75,11 @@ class AssetImporter {
 
     // 2. Load curated_us_zips.csv
     try {
-      final csvString = await rootBundle.loadString('assets/data/curated_us_zips.csv');
+      final csvString =
+          await rootBundle.loadString('assets/data/curated_us_zips.csv');
       final lines = csvString.split('\n');
-      final startIdx = (lines.isNotEmpty && lines.first.startsWith('zip,')) ? 1 : 0;
+      final startIdx =
+          (lines.isNotEmpty && lines.first.startsWith('zip,')) ? 1 : 0;
       for (var i = startIdx; i < lines.length; i++) {
         final line = lines[i].trim();
         if (line.isEmpty) continue;
@@ -91,19 +90,28 @@ class AssetImporter {
           final cleanZ = rawZip.padLeft(5, '0');
           final city = parts[1].replaceAll('"', '').trim();
           final state = parts[2].replaceAll('"', '').trim();
-          final county = parts.length > 3 ? parts[3].replaceAll('"', '').trim() : null;
-          final timezone = parts.length > 4 ? parts[4].replaceAll('"', '').trim() : null;
-          final lat = parts.length > 5 ? double.tryParse(parts[5].replaceAll('"', '')) : null;
-          final lng = parts.length > 6 ? double.tryParse(parts[6].replaceAll('"', '')) : null;
+          final county =
+              parts.length > 3 ? parts[3].replaceAll('"', '').trim() : null;
+          final timezone =
+              parts.length > 4 ? parts[4].replaceAll('"', '').trim() : null;
+          final lat = parts.length > 5
+              ? double.tryParse(parts[5].replaceAll('"', ''))
+              : null;
+          final lng = parts.length > 6
+              ? double.tryParse(parts[6].replaceAll('"', ''))
+              : null;
 
           if (zipMap.containsKey(cleanZ)) {
             final existing = zipMap[cleanZ]!;
-            if ((existing['county'] == null || (existing['county'] as String).isEmpty) &&
+            if ((existing['county'] == null ||
+                    (existing['county'] as String).isEmpty) &&
                 county != null &&
                 county.isNotEmpty) {
               existing['county'] = county;
             }
-            if (existing['timezone'] == null && timezone != null && timezone.isNotEmpty) {
+            if (existing['timezone'] == null &&
+                timezone != null &&
+                timezone.isNotEmpty) {
               existing['timezone'] = timezone;
             }
             if (existing['lat'] == null) existing['lat'] = lat;

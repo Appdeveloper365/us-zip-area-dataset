@@ -8,6 +8,7 @@ import '../../modules/lookup/screens/lookup_screen.dart';
 import '../../modules/radio/screens/radio_screen.dart';
 import '../../modules/weather/screens/weather_screen.dart';
 import '../settings/settings_screen.dart';
+import '../theme/app_logo.dart';
 
 /// Root scaffold hosting navigation for all modules and settings.
 class MainNavigation extends StatefulWidget {
@@ -31,13 +32,34 @@ class _MainNavigationState extends State<MainNavigation> {
   ];
 
   static const _destinations = [
-    NavigationDestination(icon: Icon(Icons.wb_sunny_outlined), selectedIcon: Icon(Icons.wb_sunny), label: 'Weather'),
-    NavigationDestination(icon: Icon(Icons.calendar_month_outlined), selectedIcon: Icon(Icons.calendar_month), label: 'Calendar'),
-    NavigationDestination(icon: Icon(Icons.calculate_outlined), selectedIcon: Icon(Icons.calculate), label: 'Calculator'),
-    NavigationDestination(icon: Icon(Icons.radio_outlined), selectedIcon: Icon(Icons.radio), label: 'Radio/TV'),
-    NavigationDestination(icon: Icon(Icons.location_searching_outlined), selectedIcon: Icon(Icons.location_on), label: 'Lookup'),
-    NavigationDestination(icon: Icon(Icons.content_cut_outlined), selectedIcon: Icon(Icons.content_cut), label: 'Clipper'),
-    NavigationDestination(icon: Icon(Icons.settings_outlined), selectedIcon: Icon(Icons.settings), label: 'Settings'),
+    NavigationDestination(
+        icon: Icon(Icons.wb_sunny_outlined),
+        selectedIcon: Icon(Icons.wb_sunny),
+        label: 'Weather'),
+    NavigationDestination(
+        icon: Icon(Icons.calendar_month_outlined),
+        selectedIcon: Icon(Icons.calendar_month),
+        label: 'Calendar'),
+    NavigationDestination(
+        icon: Icon(Icons.calculate_outlined),
+        selectedIcon: Icon(Icons.calculate),
+        label: 'Calculator'),
+    NavigationDestination(
+        icon: Icon(Icons.radio_outlined),
+        selectedIcon: Icon(Icons.radio),
+        label: 'Radio/TV'),
+    NavigationDestination(
+        icon: Icon(Icons.location_searching_outlined),
+        selectedIcon: Icon(Icons.location_on),
+        label: 'Lookup'),
+    NavigationDestination(
+        icon: Icon(Icons.content_cut_outlined),
+        selectedIcon: Icon(Icons.content_cut),
+        label: 'Clipper'),
+    NavigationDestination(
+        icon: Icon(Icons.settings_outlined),
+        selectedIcon: Icon(Icons.settings),
+        label: 'Settings'),
   ];
 
   @override
@@ -58,6 +80,10 @@ class _MainNavigationState extends State<MainNavigation> {
                     selectedIndex: _index,
                     onDestinationSelected: (i) => setState(() => _index = i),
                     labelType: NavigationRailLabelType.all,
+                    leading: const Padding(
+                      padding: EdgeInsets.only(bottom: 16),
+                      child: AppLogo(size: 56),
+                    ),
                     destinations: _destinations
                         .map((d) => NavigationRailDestination(
                               icon: d.icon,

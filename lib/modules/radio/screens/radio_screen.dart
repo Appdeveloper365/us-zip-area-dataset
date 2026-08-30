@@ -14,8 +14,10 @@ class RadioScreen extends ConsumerStatefulWidget {
   ConsumerState<RadioScreen> createState() => _RadioScreenState();
 }
 
-class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProviderStateMixin {
-  late final TabController _tabController = TabController(length: 2, vsync: this);
+class _RadioScreenState extends ConsumerState<RadioScreen>
+    with SingleTickerProviderStateMixin {
+  late final TabController _tabController =
+      TabController(length: 2, vsync: this);
 
   @override
   void dispose() {
@@ -29,17 +31,17 @@ class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProv
     final stationsAsync = ref.watch(stationListProvider);
     final favoritesAsync = ref.watch(favoritesProvider);
 
+    ref.listen(playbackErrorProvider, (previous, error) {
+      if (error == null || error == previous) return;
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+            SnackBar(content: Text('Unable to play station: $error')));
+    });
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Radio & TV Streaming'),
-        actions: [
-          IconButton(
-            tooltip: 'Test Stream',
-            icon: const Icon(Icons.bug_report_outlined),
-            onPressed: () => ref.read(radioPlaybackControllerProvider)
-                .play(RadioService.fallbackStations.first),
-          ),
-        ],
         bottom: TabBar(
           controller: _tabController,
           tabs: const [Tab(text: 'Browse'), Tab(text: 'Favorites')],
@@ -60,7 +62,9 @@ class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProv
                           hintText: 'Search stations...',
                           prefixIcon: Icon(Icons.search),
                         ),
-                        onChanged: (value) => ref.read(radioSearchQueryProvider.notifier).state = value,
+                        onChanged: (value) => ref
+                            .read(radioSearchQueryProvider.notifier)
+                            .state = value,
                       ),
                     ),
                     SizedBox(
@@ -74,17 +78,21 @@ class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProv
                             child: ChoiceChip(
                               label: const Text('Top'),
                               selected: selectedCategory == null,
-                              onSelected: (_) => ref.read(selectedCategoryProvider.notifier).state = null,
+                              onSelected: (_) => ref
+                                  .read(selectedCategoryProvider.notifier)
+                                  .state = null,
                             ),
                           ),
                           for (final category in RadioService.categories)
                             Padding(
-                              padding: const EdgeInsets.symmetric(horizontal: 4),
+                              padding:
+                                  const EdgeInsets.symmetric(horizontal: 4),
                               child: ChoiceChip(
                                 label: Text(category),
                                 selected: selectedCategory == category,
-                                onSelected: (_) =>
-                                    ref.read(selectedCategoryProvider.notifier).state = category,
+                                onSelected: (_) => ref
+                                    .read(selectedCategoryProvider.notifier)
+                                    .state = category,
                               ),
                             ),
                         ],
@@ -94,15 +102,19 @@ class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProv
                       child: stationsAsync.when(
                         data: (stations) {
                           if (stations.isEmpty) {
-                            return const Center(child: Text('No stations found'));
+                            return const Center(
+                                child: Text('No stations found'));
                           }
                           return ListView.builder(
                             itemCount: stations.length,
-                            itemBuilder: (context, index) => StationTile(station: stations[index]),
+                            itemBuilder: (context, index) =>
+                                StationTile(station: stations[index]),
                           );
                         },
-                        loading: () => const Center(child: CircularProgressIndicator()),
-                        error: (err, _) => Center(child: Text('Failed to load stations: $err')),
+                        loading: () =>
+                            const Center(child: CircularProgressIndicator()),
+                        error: (err, _) => Center(
+                            child: Text('Failed to load stations: $err')),
                       ),
                     ),
                   ],
@@ -110,15 +122,20 @@ class _RadioScreenState extends ConsumerState<RadioScreen> with SingleTickerProv
                 favoritesAsync.when(
                   data: (favorites) {
                     if (favorites.isEmpty) {
-                      return const Center(child: Text('No favorites yet. Tap the heart icon to save one.'));
+                      return const Center(
+                          child: Text(
+                              'No favorites yet. Tap the heart icon to save one.'));
                     }
                     return ListView.builder(
                       itemCount: favorites.length,
-                      itemBuilder: (context, index) => StationTile(station: favorites[index]),
+                      itemBuilder: (context, index) =>
+                          StationTile(station: favorites[index]),
                     );
                   },
-                  loading: () => const Center(child: CircularProgressIndicator()),
-                  error: (err, _) => Center(child: Text('Failed to load favorites: $err')),
+                  loading: () =>
+                      const Center(child: CircularProgressIndicator()),
+                  error: (err, _) =>
+                      Center(child: Text('Failed to load favorites: $err')),
                 ),
               ],
             ),

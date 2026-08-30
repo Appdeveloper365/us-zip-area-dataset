@@ -34,6 +34,7 @@ dependencies:
   # Audio streaming
   just_audio: ^0.9.42
   just_audio_background: ^0.0.1-beta.15
+  just_audio_windows: ^0.2.3
 
   # Calculator expression parsing
   math_expressions: ^2.6.0

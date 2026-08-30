@@ -19,17 +19,32 @@ class StationModel {
   final String? favicon;
 
   factory StationModel.fromJson(Map<String, dynamic> json) {
+    final favicon = _optionalHttpUrl(json['favicon']);
     return StationModel(
       id: json['stationuuid'] as String? ?? json['name'] as String,
       name: json['name'] as String? ?? 'Unknown station',
-      streamUrl: json['url_resolved'] as String? ?? json['url'] as String? ?? '',
+      streamUrl:
+          json['url_resolved'] as String? ?? json['url'] as String? ?? '',
       category: (json['tags'] as String? ?? '').split(',').firstWhere(
             (t) => t.trim().isNotEmpty,
             orElse: () => 'general',
           ),
       country: json['country'] as String? ?? '',
-      favicon: (json['favicon'] as String?)?.isEmpty ?? true ? null : json['favicon'] as String,
+      favicon: favicon,
     );
+  }
+
+  static String? _optionalHttpUrl(Object? value) {
+    if (value is! String) return null;
+    final trimmed = value.trim();
+    if (trimmed.isEmpty || trimmed.toLowerCase() == 'null') return null;
+    final uri = Uri.tryParse(trimmed);
+    if (uri == null ||
+        !uri.hasAuthority ||
+        (uri.scheme != 'http' && uri.scheme != 'https')) {
+      return null;
+    }
+    return trimmed;
   }
 
   Map<String, dynamic> toJson() => {
