@@ -144,7 +144,6 @@ Publisher verification checklist before making formal accessibility claims:
 
 ## Submission checklist
 
-- Replace all `<your-github-pages-domain>` URL placeholders after enabling GitHub Pages.
 - Verify the support and privacy URLs are public, stable, and do not require sign-in.
 - Capture screenshots from version 1.0.0 with no personal data or unlicensed artwork.
 - Reconfirm every age-rating response against the final binary and current questionnaire.
