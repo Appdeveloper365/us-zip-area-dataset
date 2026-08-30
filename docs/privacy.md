@@ -58,7 +58,7 @@ This data never leaves your device, is not accessible to the developer, and is d
 - The stream owner may see your IP address and standard connection metadata, exactly as any website you visit does. Their handling of that data is governed by **their** privacy policies, not this one.
 - The developer does not operate or maintain any streaming servers and has no ownership or control over the content, availability, or licensing of any stream.
 
-The app may also connect to a static directory source to refresh the station list, and to download updated copies of the built-in ZIP / area code / city dataset. No personal data is sent with these requests.
+The app may also connect to a static directory source to refresh the station list, and to download updated copies of the built-in ZIP / area code / city dataset. These files are hosted on GitHub and downloaded like any ordinary file: no personal data, account identifier, or search history is sent with the request, and GitHub's servers see only standard connection metadata (such as your IP address) under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## 5. Microsoft Store Platform Data
 
